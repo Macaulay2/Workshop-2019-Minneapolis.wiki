@@ -1,9 +1,9 @@
 Welcome to the Workshop-2019-Minneapolis wiki!
 
-## Questions & Answers
+## Questions & Answers (M2 or SAGE)
 * _Type your question below_
 
-Receive a short answer here or in a Q&A session
+Receive an answer here (or in a Q&A session)
 
 ### Open questions:
 * _???_
