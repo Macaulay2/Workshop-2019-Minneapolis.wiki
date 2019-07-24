@@ -32,6 +32,8 @@ Receive an answer here (or in a Q&A session)
 
 * I'm using objects of type `T` (`T = new Type of HashTable`) to index variables. When I look at a list of these variables, it prints nicely because I've defined `net T`. But when I make a `matrix` full of these variables, it prints horribly, with the underlying `HashTable` of each variable printed in full. I think I figured out that this is because I also needed a `toString` method for `T`. But I suspect there are many other "standard" methods that `T` needs that I've omitted. Is there a list somewhere of "methods you should always definitely implement for your new types" ?
 
+* How do you determine what the current ring is in M2?
+
 ### Answered questions:
 * _How to install M2 under Windows?_
 
