@@ -34,6 +34,14 @@ Receive an answer here (or in a Q&A session)
 
 * How do you determine what the current ring is in M2?
 
+* I have a type `T`, and I've implemented `T ? T`. When I take an object `X` of type `T` and do `X ? X`, the output is
+
+`o1 = ==`
+
+`o1 = Keyword`
+
+But when I try `X == X` I get the error `no method for binary operator == applied to objects`. Can I use my `?` to implement `==`?
+
 ### Answered questions:
 * _How to install M2 under Windows?_
 
