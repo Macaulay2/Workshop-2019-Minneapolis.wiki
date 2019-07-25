@@ -44,6 +44,8 @@ But when I try `X == X` I get the error `no method for binary operator == applie
 
 * Can someone please show me how to use Sage and M2 together? --Josephine
 
+* How do `Dictionary`s work in M2?
+
 ### Answered questions:
 * _How to install M2 under Windows?_
 
