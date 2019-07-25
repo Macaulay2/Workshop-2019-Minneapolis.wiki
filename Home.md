@@ -52,3 +52,6 @@ But when I try `X == X` I get the error `no method for binary operator == applie
 One way is described [here](https://gist.github.com/eivan/cab0b0a29eebd91d767ea6ad7448368e).
 It also should be possible to compile M2 from sources in the LSW (Linux subsystem for Windows)
 
+* _Can you post an intro M2 tutorial (from Monday)?_
+
+Here it is: [intro for beginners](https://github.com/Macaulay2/Workshop-2019-Minneapolis/blob/master/intro-tutorial.m2)
