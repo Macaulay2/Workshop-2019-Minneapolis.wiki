@@ -42,6 +42,8 @@ Receive an answer here (or in a Q&A session)
 
 But when I try `X == X` I get the error `no method for binary operator == applied to objects`. Can I use my `?` to implement `==`?
 
+* Can someone please show me how to use Sage and M2 together? --Josephine
+
 ### Answered questions:
 * _How to install M2 under Windows?_
 
